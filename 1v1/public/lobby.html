@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lobby | 1v1 Games</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Game Lobby</h1>
+      <p id="welcome">Loading profile...</p>
+
+      <section class="card">
+        <h2>Your stats</h2>
+        <div class="stat-grid" id="stats"></div>
+      </section>
+
+      <section class="card">
+        <h2>Recent matches</h2>
+        <div class="match-list" id="matches"></div>
+      </section>
+
+      <section class="card">
+        <h2>Multiplayer rooms</h2>
+        <p>Create a room or join with a code.</p>
+        <div class="room-actions">
+          <label for="gameType">Game</label>
+          <select id="gameType">
+            <option value="tictactoe">Tic-Tac-Toe</option>
+          </select>
+          <button type="button" id="createRoom">Create room</button>
+        </div>
+        <div class="room-actions">
+          <label for="roomCode">Room code</label>
+          <input id="roomCode" name="roomCode" type="text" placeholder="ABC123" />
+          <button type="button" id="joinRoom">Join room</button>
+          <button type="button" id="leaveRoom">Leave room</button>
+        </div>
+        <div class="room-actions">
+          <a id="openGame" class="button" href="/tictactoe.html">Open game board</a>
+        </div>
+        <div id="roomStatus" class="room-status">Not connected to a room.</div>
+        <div id="roomPlayers" class="room-players"></div>
+      </section>
+
+      <button id="logout">Log out</button>
+      <div id="alert" class="alert"></div>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/lobby.js"></script>
+  </body>
+</html>

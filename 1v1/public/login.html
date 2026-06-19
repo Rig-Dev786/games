@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | 1v1 Games</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Welcome back</h1>
+      <p>Log in to enter the lobby.</p>
+
+      <form id="loginForm">
+        <div>
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" required />
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required />
+        </div>
+        <button type="submit">Log in</button>
+      </form>
+
+      <div id="alert" class="alert"></div>
+
+      <p>
+        New here?
+        <a href="/register.html">Create account</a>
+      </p>
+    </main>
+
+    <script src="/js/login.js"></script>
+  </body>
+</html>

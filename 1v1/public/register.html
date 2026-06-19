@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | 1v1 Games</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Create account</h1>
+      <p>Register to track your wins, losses, and matches.</p>
+
+      <form id="registerForm">
+        <div>
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" required />
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required />
+        </div>
+        <button type="submit">Create account</button>
+      </form>
+
+      <div id="alert" class="alert"></div>
+
+      <p>
+        Already have an account?
+        <a href="/login.html">Log in</a>
+      </p>
+    </main>
+
+    <script src="/js/register.js"></script>
+  </body>
+</html>
